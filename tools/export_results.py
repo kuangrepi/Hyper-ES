@@ -16,7 +16,7 @@ def export(source, output):
     efficiency = read('efficiency.json')
     write('efficiency.json', efficiency)
     with (output/'efficiency.csv').open('w') as f:
-        writer=csv.DictWriter(f,fieldnames=list(efficiency[0]));writer.writeheader();writer.writerows(efficiency)
+        writer=csv.DictWriter(f,fieldnames=list(efficiency[0]),lineterminator='\n');writer.writeheader();writer.writerows(efficiency)
     write('accuracy.json',read('accuracy_comparison.json'))
     write('gradient_samples.json',read('gradient_sample_budget.json'))
     write('software_versions.json',read('software_versions.json'))
@@ -46,7 +46,7 @@ def export(source, output):
     grid=list(csv.DictReader((source/'grid/results.csv').open()))
     assert len(grid)==84
     with (output/'grid.csv').open('w') as f:
-        writer=csv.DictWriter(f,fieldnames=list(grid[0]));writer.writeheader();writer.writerows(grid)
+        writer=csv.DictWriter(f,fieldnames=list(grid[0]),lineterminator='\n');writer.writeheader();writer.writerows(grid)
     write('MANIFEST.json',dict(files={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(output.iterdir())},
         excluded=['model weights','raw generated answers','raw telemetry','local paths and process/GPU UUIDs'],
         note='Sanitized compact export of a completed run; not a benchmark of the newly packaged serial reference.'))
