@@ -1,0 +1,23 @@
+{
+  "files": {
+    "accuracy.json": "d4d58dcbf29b92fe35e071637d66fa5292fe48b4a048cf5185de0952eef553d3",
+    "data_protocol.json": "f19ee723b11a3dbfc3360bc91c0101808dc2d1fd7dfd44f37073729490fbe409",
+    "efficiency.csv": "cfbce810e4028479e2d90f3a3bf7729acf33ff5dcc39216498136af2595cbdaa",
+    "efficiency.json": "991d41e1f3cf892fda56c57e93fbf37c8727c9b4582d8120d3535b855f65d0f9",
+    "es_history.json": "a1bea09d004195c7ce0184ee469577f40af6cee5ebef84ab2440fd7374583b03",
+    "gradient_samples.json": "75ec1e0d51afb0c88040580c35e9af6f3752ce5ca183644215c13a2e426c8d3d",
+    "grid.csv": "762c7f823dd5151c9eb5177d627989abc7175838cf6333cdf238b20a09a819d6",
+    "native_memory_and_counts.json": "bc2bcce145e57f0715254810d8e7c472cd4b08667161eb7bd38d5e1350b6fa16",
+    "protocol.json": "8c0844ed31266043d94383e86ad21fe08e23e7ad7d727fd37fcaeeac7df49819",
+    "software_versions.json": "079f38b7137e09663075eae1397bd7c79d55c947a7b86daf901717033b294c68",
+    "stages.json": "0f4b74d62ce45c0f7b5611e01892e7fc90371603efc58d7ace21a559ac521969",
+    "timing_boundaries.json": "38394249a70964b1b9d81f9c2d6cef9b25bcbaee63f8411a49d75d15c0c40fa4"
+  },
+  "excluded": [
+    "model weights",
+    "raw generated answers",
+    "raw telemetry",
+    "local paths and process/GPU UUIDs"
+  ],
+  "note": "Sanitized compact export of a completed run; not a benchmark of the newly packaged serial reference."
+}

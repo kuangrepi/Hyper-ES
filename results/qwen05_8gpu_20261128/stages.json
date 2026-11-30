@@ -1,0 +1,224 @@
+[
+  {
+    "stage": "directions",
+    "start_unix": 1795870935.758439,
+    "end_unix": 1795882378.7420528,
+    "wall_hours": 3.1786065595177933,
+    "allocated_gpu_count": 8,
+    "resources": {
+      "samples": 202371,
+      "per_gpu_peak_bytes": {
+        "0": 25739067392,
+        "1": 25757941760,
+        "2": 25697124352,
+        "3": 25766330368,
+        "4": 25766330368,
+        "5": 25722290176,
+        "6": 25682444288,
+        "7": 25749553152
+      },
+      "peak_memory_GB": 25.766330368,
+      "sampling_interval_median_s": 0.050887669902294874,
+      "sampling_interval_max_s": 0.479631993919611,
+      "energy_kWh_estimate": 2.8942165954702896,
+      "host_system_memory_peak_GB": 351.97730816,
+      "workload_sum_RSS_peak_GB": 265.059741696,
+      "RSS_caveat": "sum over process tree; shared pages may be counted more than once",
+      "average_sampled_gpu_utilization": {
+        "0": 27.781020996091335,
+        "1": 27.681313033982143,
+        "2": 11.195665386839023,
+        "3": 12.705362922553133,
+        "4": 14.048870638579638,
+        "5": 15.385583902831927,
+        "6": 16.195275014700723,
+        "7": 17.337172816263198
+      }
+    }
+  },
+  {
+    "stage": "grid",
+    "start_unix": 1795882382.404665,
+    "end_unix": 1795883736.8301523,
+    "wall_hours": 0.3762293020069289,
+    "allocated_gpu_count": 8,
+    "resources": {
+      "samples": 24910,
+      "per_gpu_peak_bytes": {
+        "0": 24828444672,
+        "1": 22417440768,
+        "2": 22417440768,
+        "3": 22417440768,
+        "4": 22417440768,
+        "5": 22417440768,
+        "6": 22417440768,
+        "7": 22417440768
+      },
+      "peak_memory_GB": 24.828444672,
+      "sampling_interval_median_s": 0.05085928924381733,
+      "sampling_interval_max_s": 0.1744472598657012,
+      "energy_kWh_estimate": 0.3389192833927708,
+      "host_system_memory_peak_GB": 321.16688896,
+      "workload_sum_RSS_peak_GB": 153.475510272,
+      "RSS_caveat": "sum over process tree; shared pages may be counted more than once",
+      "average_sampled_gpu_utilization": {
+        "0": 26.202890405459655,
+        "1": 12.581774387796067,
+        "2": 12.191890806904857,
+        "3": 12.060457647531113,
+        "4": 11.50766760337214,
+        "5": 11.258892011240466,
+        "6": 11.195343235648334,
+        "7": 10.877077478924127
+      }
+    }
+  },
+  {
+    "stage": "es",
+    "start_unix": 1795883737.3173082,
+    "end_unix": 1795891191.7908957,
+    "wall_hours": 2.070687108172052,
+    "allocated_gpu_count": 8,
+    "resources": {
+      "samples": 138217,
+      "per_gpu_peak_bytes": {
+        "0": 25669402624,
+        "1": 23382130688,
+        "2": 23382130688,
+        "3": 23382130688,
+        "4": 23382130688,
+        "5": 23382130688,
+        "6": 23382130688,
+        "7": 23382130688
+      },
+      "peak_memory_GB": 25.669402624,
+      "sampling_interval_median_s": 0.05073661357164383,
+      "sampling_interval_max_s": 0.46207785699516535,
+      "energy_kWh_estimate": 2.6426517355241654,
+      "host_system_memory_peak_GB": 232.362422272,
+      "workload_sum_RSS_peak_GB": 59.88732928,
+      "RSS_caveat": "sum over process tree; shared pages may be counted more than once",
+      "average_sampled_gpu_utilization": {
+        "0": 57.5119196625596,
+        "1": 25.104191235520958,
+        "2": 24.878104719390524,
+        "3": 23.460377522301886,
+        "4": 23.765484708827422,
+        "5": 24.690320293451602,
+        "6": 24.327369281636848,
+        "7": 23.925877424629387
+      }
+    }
+  },
+  {
+    "stage": "grpo",
+    "start_unix": 1795891235.2575133,
+    "end_unix": 1795910352.8050601,
+    "wall_hours": 5.310429873967595,
+    "allocated_gpu_count": 8,
+    "resources": {
+      "samples": 348795,
+      "per_gpu_peak_bytes": {
+        "0": 25768558592,
+        "1": 25768558592,
+        "2": 25768558592,
+        "3": 25768558592,
+        "4": 25768558592,
+        "5": 25768558592,
+        "6": 25768558592,
+        "7": 25768558592
+      },
+      "peak_memory_GB": 25.768558592,
+      "sampling_interval_median_s": 0.05080060986801982,
+      "sampling_interval_max_s": 0.7068707477301359,
+      "energy_kWh_estimate": 6.774981708731191,
+      "host_system_memory_peak_GB": 280.279175168,
+      "workload_sum_RSS_peak_GB": 155.216637952,
+      "RSS_caveat": "sum over process tree; shared pages may be counted more than once",
+      "average_sampled_gpu_utilization": {
+        "0": 56.16814461216474,
+        "1": 56.13659312776846,
+        "2": 56.39100331140068,
+        "3": 55.7710173597672,
+        "4": 55.65979156811307,
+        "5": 55.64369328688771,
+        "6": 55.58871543456758,
+        "7": 55.648398056164794
+      }
+    }
+  },
+  {
+    "stage": "test_hyper",
+    "start_unix": 1795910412.5055928,
+    "end_unix": 1795910839.1008062,
+    "wall_hours": 0.11849867049087252,
+    "allocated_gpu_count": 8,
+    "resources": {
+      "samples": 7963,
+      "per_gpu_peak_bytes": {
+        "0": 21159149568,
+        "1": 474808320,
+        "2": 474808320,
+        "3": 474808320,
+        "4": 474808320,
+        "5": 474808320,
+        "6": 474808320,
+        "7": 474808320
+      },
+      "peak_memory_GB": 21.159149568,
+      "sampling_interval_median_s": 0.050714295357465744,
+      "sampling_interval_max_s": 0.1722087198868394,
+      "energy_kWh_estimate": 0.03972290602051152,
+      "host_system_memory_peak_GB": 182.878629888,
+      "workload_sum_RSS_peak_GB": 4.461391872,
+      "RSS_caveat": "sum over process tree; shared pages may be counted more than once",
+      "average_sampled_gpu_utilization": {
+        "0": 21.338314705512996,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    }
+  },
+  {
+    "stage": "test_grpo",
+    "start_unix": 1795910839.2970843,
+    "end_unix": 1795911294.4039044,
+    "wall_hours": 0.12641856144001293,
+    "allocated_gpu_count": 8,
+    "resources": {
+      "samples": 8502,
+      "per_gpu_peak_bytes": {
+        "0": 21159149568,
+        "1": 474808320,
+        "2": 474808320,
+        "3": 474808320,
+        "4": 474808320,
+        "5": 474808320,
+        "6": 474808320,
+        "7": 474808320
+      },
+      "peak_memory_GB": 21.159149568,
+      "sampling_interval_median_s": 0.0507110096514225,
+      "sampling_interval_max_s": 0.170858564786613,
+      "energy_kWh_estimate": 0.04167000332018489,
+      "host_system_memory_peak_GB": 182.819381248,
+      "workload_sum_RSS_peak_GB": 4.469456896,
+      "RSS_caveat": "sum over process tree; shared pages may be counted more than once",
+      "average_sampled_gpu_utilization": {
+        "0": 20.42801693719125,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0
+      }
+    }
+  }
+]

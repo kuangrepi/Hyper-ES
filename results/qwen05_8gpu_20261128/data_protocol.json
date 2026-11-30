@@ -1,0 +1,19 @@
+{
+  "validation_rows": 600,
+  "prompt_limit": 512,
+  "rollout_response_limit": 1024,
+  "global_train_batch": 256,
+  "rollout_group_size": 8,
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "final_eval_datasets": [
+    "val_matched",
+    "gsm8k_test_instruct",
+    "svamp_instruct",
+    "multiarith_instruct",
+    "gsmhard_instruct"
+  ],
+  "fitness_scorer": "normalized extracted answer equality",
+  "final_scorer": "MathVerify",
+  "note": "Both methods use the same final evaluator; fitness and final scorers are distinct and explicitly retained"
+}

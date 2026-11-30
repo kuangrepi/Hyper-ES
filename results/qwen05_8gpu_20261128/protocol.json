@@ -1,0 +1,62 @@
+{
+  "seed": 605,
+  "gpu_count": 8,
+  "model": "Qwen2.5-0.5B-Instruct",
+  "gpu_model": "NVIDIA GeForce RTX 3090",
+  "generations": 50,
+  "population": 24,
+  "grid_evaluations": 84,
+  "scale_grid": [
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.7,
+    2.8,
+    2.9,
+    3.0
+  ],
+  "dare_ps": [
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "sigma0": 0.3,
+  "initial_covariance": "identity; all coordinate stds=1",
+  "dropout": "sigmoid (0,1)",
+  "paper": "https://arxiv.org/html/2608.05541v1",
+  "paper_reference": "Table 9 and Appendix D.2",
+  "paper_conflicts": [
+    {
+      "item": "Qwen training output length",
+      "main_section_4_1": 1024,
+      "appendix_table_7": 2048,
+      "chosen": 1024,
+      "reason": "main text agrees with historical actual training logs"
+    },
+    {
+      "item": "grid flags",
+      "appendix_D2": "across flag combinations",
+      "table_9": "DARE+TIES only",
+      "chosen": "DARE+TIES only, 84 evaluations, matching the efficiency table"
+    }
+  ],
+  "gpu_hours": "eight reserved GPUs times elapsed; no utilization discount",
+  "hyper_boundary": "before first direction launch through final evaluation result receipt inside ES",
+  "memory_boundary": "same time interval as main elapsed time; export also recorded separately in stage logs",
+  "baseline_boundary": "training script launch through model selection/export"
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "gen": 1,
+    "best_acc": 0.5983333333333334,
+    "mean_acc": 0.5904861111111112,
+    "cma_sigma": 0.2976216214586931,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 2,
+    "best_acc": 0.6,
+    "mean_acc": 0.5894444444444445,
+    "cma_sigma": 0.29541907292301695,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 3,
+    "best_acc": 0.6,
+    "mean_acc": 0.589375,
+    "cma_sigma": 0.29332365012096434,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 4,
+    "best_acc": 0.6,
+    "mean_acc": 0.5915277777777778,
+    "cma_sigma": 0.29134004613604986,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 5,
+    "best_acc": 0.6,
+    "mean_acc": 0.592013888888889,
+    "cma_sigma": 0.2894381996645648,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 6,
+    "best_acc": 0.5966666666666667,
+    "mean_acc": 0.5908333333333333,
+    "cma_sigma": 0.2876030160578578,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 7,
+    "best_acc": 0.5983333333333334,
+    "mean_acc": 0.5910416666666667,
+    "cma_sigma": 0.28584091669029843,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 8,
+    "best_acc": 0.5983333333333334,
+    "mean_acc": 0.5931944444444445,
+    "cma_sigma": 0.2841628008537127,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 9,
+    "best_acc": 0.6,
+    "mean_acc": 0.5925,
+    "cma_sigma": 0.2825595953760956,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 10,
+    "best_acc": 0.6033333333333334,
+    "mean_acc": 0.5934722222222222,
+    "cma_sigma": 0.2810043617884055,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 11,
+    "best_acc": 0.6033333333333334,
+    "mean_acc": 0.5950000000000001,
+    "cma_sigma": 0.27951470981418036,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 12,
+    "best_acc": 0.6033333333333334,
+    "mean_acc": 0.5943055555555556,
+    "cma_sigma": 0.27807685254171094,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 13,
+    "best_acc": 0.6,
+    "mean_acc": 0.5941666666666667,
+    "cma_sigma": 0.27670531222557593,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 14,
+    "best_acc": 0.6,
+    "mean_acc": 0.5956944444444444,
+    "cma_sigma": 0.2753809794630481,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 15,
+    "best_acc": 0.605,
+    "mean_acc": 0.5942361111111111,
+    "cma_sigma": 0.27410842130712887,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 16,
+    "best_acc": 0.605,
+    "mean_acc": 0.5961805555555556,
+    "cma_sigma": 0.2728779739685409,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 17,
+    "best_acc": 0.61,
+    "mean_acc": 0.5968749999999999,
+    "cma_sigma": 0.27167896172424644,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 18,
+    "best_acc": 0.6033333333333334,
+    "mean_acc": 0.5954166666666667,
+    "cma_sigma": 0.2705292892895256,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 19,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.5975694444444445,
+    "cma_sigma": 0.2694179447722562,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 20,
+    "best_acc": 0.6033333333333334,
+    "mean_acc": 0.5979166666666668,
+    "cma_sigma": 0.2683490625595689,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 21,
+    "best_acc": 0.61,
+    "mean_acc": 0.6005555555555556,
+    "cma_sigma": 0.2673143457528289,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 22,
+    "best_acc": 0.6083333333333333,
+    "mean_acc": 0.5991666666666667,
+    "cma_sigma": 0.26632021468940376,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 23,
+    "best_acc": 0.605,
+    "mean_acc": 0.5970138888888888,
+    "cma_sigma": 0.26535892936368327,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 24,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.5993055555555556,
+    "cma_sigma": 0.26442411698915813,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 25,
+    "best_acc": 0.6083333333333333,
+    "mean_acc": 0.600625,
+    "cma_sigma": 0.263504705092038,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 26,
+    "best_acc": 0.605,
+    "mean_acc": 0.5982638888888889,
+    "cma_sigma": 0.2626231449462233,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 27,
+    "best_acc": 0.605,
+    "mean_acc": 0.5980555555555556,
+    "cma_sigma": 0.26177482654283674,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 28,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.5995138888888889,
+    "cma_sigma": 0.260943955833326,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 29,
+    "best_acc": 0.6116666666666667,
+    "mean_acc": 0.6001388888888889,
+    "cma_sigma": 0.26013655228407573,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 30,
+    "best_acc": 0.6083333333333333,
+    "mean_acc": 0.5990277777777777,
+    "cma_sigma": 0.2593588267083306,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 31,
+    "best_acc": 0.61,
+    "mean_acc": 0.6018055555555556,
+    "cma_sigma": 0.2586107823375075,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 32,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.6000694444444444,
+    "cma_sigma": 0.257881677655408,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 33,
+    "best_acc": 0.605,
+    "mean_acc": 0.5995833333333334,
+    "cma_sigma": 0.25716843334628586,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 34,
+    "best_acc": 0.6083333333333333,
+    "mean_acc": 0.6015972222222222,
+    "cma_sigma": 0.256498341166139,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 35,
+    "best_acc": 0.61,
+    "mean_acc": 0.5995138888888889,
+    "cma_sigma": 0.2558285611519829,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 36,
+    "best_acc": 0.6116666666666667,
+    "mean_acc": 0.601875,
+    "cma_sigma": 0.25517028717980833,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 37,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.5998611111111111,
+    "cma_sigma": 0.2545348844423512,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 38,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.5996527777777779,
+    "cma_sigma": 0.2539020006924574,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 39,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.5991666666666667,
+    "cma_sigma": 0.2532872906902732,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 40,
+    "best_acc": 0.6116666666666667,
+    "mean_acc": 0.6011111111111112,
+    "cma_sigma": 0.2526883490170228,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 41,
+    "best_acc": 0.61,
+    "mean_acc": 0.6,
+    "cma_sigma": 0.2521041041205003,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 42,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.601111111111111,
+    "cma_sigma": 0.25154591718645625,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 43,
+    "best_acc": 0.61,
+    "mean_acc": 0.600486111111111,
+    "cma_sigma": 0.25100763679778837,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 44,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.6008333333333334,
+    "cma_sigma": 0.25046797256330877,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 45,
+    "best_acc": 0.6116666666666667,
+    "mean_acc": 0.6017361111111111,
+    "cma_sigma": 0.2499481988372089,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 46,
+    "best_acc": 0.605,
+    "mean_acc": 0.6,
+    "cma_sigma": 0.24943246906093702,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 47,
+    "best_acc": 0.6083333333333333,
+    "mean_acc": 0.5995138888888889,
+    "cma_sigma": 0.24893601153012884,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 48,
+    "best_acc": 0.6066666666666667,
+    "mean_acc": 0.6017361111111111,
+    "cma_sigma": 0.248463951102984,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 49,
+    "best_acc": 0.6083333333333333,
+    "mean_acc": 0.6022222222222222,
+    "cma_sigma": 0.24800680586305796,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  },
+  {
+    "gen": 50,
+    "best_acc": 0.6083333333333333,
+    "mean_acc": 0.6013194444444444,
+    "cma_sigma": 0.24757214242946804,
+    "optimizer_diagnostics": {},
+    "bootstrap": {}
+  }
+]

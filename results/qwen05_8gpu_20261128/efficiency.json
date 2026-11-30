@@ -1,0 +1,14 @@
+[
+  {
+    "method": "Hyper-ES",
+    "wall_hours": 5.623028025285134,
+    "gpu_hours": 44.98422420228107,
+    "peak_memory_GB": 25.766330368
+  },
+  {
+    "method": "GRPO-LoRA",
+    "wall_hours": 5.310429873967595,
+    "gpu_hours": 42.48343899174076,
+    "peak_memory_GB": 25.768558592
+  }
+]

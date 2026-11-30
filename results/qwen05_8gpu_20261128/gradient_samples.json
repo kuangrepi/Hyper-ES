@@ -1,0 +1,9 @@
+{
+  "hyper_prompt_draws": 17920.0,
+  "baseline_prompt_draws": 19968.0,
+  "reduction_fraction": 0.10256410256410253,
+  "baseline_dataset_rows": 20000,
+  "reduction_vs_nominal_dataset": 0.10399999999999998,
+  "rollout_group_size": 8,
+  "note": "Counts actual actor-update input trajectories, not nominal dataset sizes"
+}

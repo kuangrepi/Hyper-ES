@@ -1,0 +1,13 @@
+{
+  "first_direction": {
+    "unix": 1795870937.652272,
+    "monotonic": 6568240.912666124
+  },
+  "last_search_eval": {
+    "unix": 1795891180.5531616,
+    "monotonic": 6588483.813557151,
+    "generation": 50,
+    "candidates": 24
+  },
+  "completed_unix": 1795911294.6080706
+}

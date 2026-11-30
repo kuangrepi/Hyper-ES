@@ -1,0 +1,4 @@
+numpy>=1.24
+torch>=2.2
+safetensors>=0.4
+cma==4.4.4
